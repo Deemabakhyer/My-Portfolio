@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <mata charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+            integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>Deema Bakhyer</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h2 id="logo">DEEMA BAKHYER</h2>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#ea">EXTRACURRICULAR ACTIVITIES</a></li>
+                    <li><a href="#contact">CONTACT INFORMATION</a></li>
+                </ul>
+
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="text-box">
+            <h1>Deema Bakhyer</h1>
+            <p>Computer Science student at Umm al-Qura University</p>
+            <a href="about.html" class="hero-btn">Click Here To Know More</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+            <h1>About Me</h1>
+            <div class="row">
+                <div class="about-col">
+                    <img src="images\me.jpg" alt="immggg">
+                    <div class="layer"></div>
+                </div>
+                <p>
+                    enthusiastic Computer Science student eager to gain hands-on experience through co-op opportunities
+                    in
+                    the
+                    IT field. I possess strong technical skills, including programming in Java, Python, and SQL, as well
+                    as
+                    UI/UX development using HTML, CSS, and JavaScript. I stand out for my creative thinking and teamwork
+                    abilities, demonstrated through various programming projects such as a Clinic Management System and
+                    a
+                    Pharmacy System. Additionally, I have achieved notable success in competitions, including securing
+                    second place in the "Occupational Health and Safety Hackathon." I am committed to continuously
+                    enhancing my technical and interpersonal skills through active participation in student
+                    activities and volunteering. I am also highly proficient in English.
+                </p>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills">
+            <h1>Skills</h1>
+            <div class="skill">
+                <label for="skill1">Front end development</label>
+                <progress id="skill1" value="80" max="100"></progress>
+            </div>
+
+            <div class="skill">
+                <label for="skill2">Back end development</label>
+                <progress id="skill2" value="80" max="100"></progress>
+            </div>
+
+            <div class="skill">
+                <label for="skill3">Web development</label>
+                <progress id="skill3" value="80" max="100"></progress>
+            </div>
+
+            <div class="skill">
+                <label for="skill4">Software documentation</label>
+                <progress id="skill4" value="80" max="100"></progress>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects">
+            <h1>Projects</h1>
+            <div class="row">
+                <div class="projects-col">
+                    <h3>Sallatk App</h3>
+                    <img src="images\sallatk.png" alt="sallatk" class="projects-img">
+                    <p>
+                        Sallatk allows users to shop online with ease, and aims to provide a convenient
+                        shopping experience by showcasing products, enabling users to add items to a shopping cart, and
+                        completing orders with payment options. It also allows local merchants to add their products to
+                        the application. developed using javaFX for the front end and MySQL for the back end.
+                    </p>
+                </div>
+                <div class="projects-col">
+                    <h3>Masaar</h3>
+                    <img src="images/masaar.png" alt="img2" class="projects-img">
+                    <p>
+                        Masaar is a ride hailing mobile application that connects passengers with drivers for convenient transportation services.
+                        Developed using Flutter for the front end and Supabase for the back end, it offers real-time ride tracking, secure payments, and user-friendly interfaces for both passengers and drivers.
+                    </p>
+                </div>
+                <div class="projects-col">
+                    <h3>Hot Pie Crew</h3>
+                    <img src="images/pizza.png" alt="img3" class="projects-img">
+                    <p>
+                        simple, pixel art retro style pizza making game where players can create and customize their own pizzas by selecting various toppings and ingredients.
+                        developed using JavaScript, html, and css.
+
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXTRACURRICULAR ACTIVITIES -->
+        <section id="ea" class="ea">
+            <h1>Extracurricular Activities</h1>
+            <div class="row">
+                <div class="ea-col">
+                    <img src="images\ea1.jpg" alt="immggg">
+                    <div class="layer">
+                        <h3>occupational health and safety hackathon 2024</h3>
+                    </div>
+                </div>
+                <div class="ea-col">
+                    <img src="images\ea2.jpeg" alt="immggg">
+                    <div class="layer">
+                        <h3>the 6th national programming competition</h3>
+                    </div>
+                </div>
+                <div class="ea-col">
+                    <img src="images\ea3.jpeg" alt="immggg">
+                    <div class="layer">
+                        <h3>Challenge of improving the mobility experience for performing Tawaf<br> and Sa'i</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h4>Contact me</h4>
+        <a href="https://x.com/deemabakhyer"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.linkedin.com/in/deema-bakhyer-296b28272/"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:deemabakhyer@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/Deemabakhyer"><i class="fa-brands fa-github"></i></a>
+        <p>© 2025 Deema Bakhyer. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT FOR TOGGLE MENU -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+    <!-- <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+    <script>
+        // ===== CONFIG =====
+        const HEADER_SELECTOR = 'nav';     // your fixed header
+        const SCROLL_CONTAINER = document.scrollingElement || document.documentElement;
+
+        function getHeaderOffset() {
+            const header = document.querySelector(HEADER_SELECTOR);
+            return header ? header.offsetHeight : 0;
+        }
+
+        function scrollWithOffset(targetEl) {
+            const y = targetEl.getBoundingClientRect().top + window.pageYOffset - getHeaderOffset();
+            window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+
+        // Handle clicks on same-page anchors
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', (e) => {
+                const id = a.getAttribute('href');
+                const target = document.querySelector(id);
+                if (target) {
+                    e.preventDefault();
+                    scrollWithOffset(target);
+                }
+            });
+        });
+
+        // If page loads with a hash (e.g., index.html#projects), smooth-scroll after load
+        window.addEventListener('load', () => {
+            if (location.hash) {
+                const target = document.querySelector(location.hash);
+                if (target) {
+                    // Jump to top first to avoid the browser’s instant jump,
+                    // then do our smooth scroll with offset:
+                    window.scrollTo(0, 0);
+                    setTimeout(() => scrollWithOffset(target), 0);
+                }
+            }
+        });
+    </script> -->
+
+</body>
+
+</html>
